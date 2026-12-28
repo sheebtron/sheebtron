@@ -1,16 +1,13 @@
-## Hi there 👋
+### Hi there! 👋
 
-<!--
-**sheebtron/sheebtron** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm Shelby, a technical community manager, game developer, and neuroscience enthusiast based in Florida.
 
-Here are some ideas to get you started:
+I currently work at [Meta](https://www.meta.com/) as a Technical Community Manager in Generative AI, where I support developers, build workflows, and help create games and interactive experiences. I also lead marketing initiatives at [Nitrate Games](https://www.nitrategames.com/) and run my own creative agency, [Lockedn Studio](https://www.lockedn.gg/).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Previously, I served in the United States Air Force. My academic background is in psychology and neuroscience, and I'm fascinated by the intersection of artificial intelligence, cognitive science, and human behavior.
+
+Outside of work, I'm developing two indie games and slowly getting my own game studio off the ground. I make art, play video games, ride horses, spend time with all my pets, and recently started creating tech content (77K+ combined followers and counting).
+
+#### Let's connect!
+
+[LinkedIn](https://www.linkedin.com/in/shelby-schweitzer-43512a213/) · [Lockedn Studio](https://www.lockedn.gg/)
